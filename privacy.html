@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — PhysMatPublisher</title>
+<meta name="description" content="Сведения об обработке данных, подключении YouTube, использовании OpenAI и отзыве доступа."><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://publisher.stemschool.online/privacy.html">
+<style>
+:root{--ink:#112f36;--teal:#08665d;--paper:#f8f8f3;--line:#cbd9d1;--lime:#d8f591}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{width:min(1120px,91%);margin:auto}a{color:var(--teal);text-underline-offset:.2em;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+header,footer{border-block-end:1px solid var(--line)}.bar,nav,.logo{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.bar{justify-content:space-between;padding:23px 0}.logo{gap:10px;font-size:20px;letter-spacing:-.7px;font-weight:750;color:var(--ink);text-decoration:none}
+nav{font-size:15px;gap:20px}nav a{text-decoration:none}nav a[aria-current],nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+main{padding:42px 0 64px}h1,h2,h3,p{margin:0 0 .85em}h1,h2,h3{line-height:1.15;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,56px);margin-bottom:24px}h2{font-size:clamp(23px,3vw,32px);margin:1.45em 0 .6em}
+h3{font-size:22px}.label,.num{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.38fr 1fr;gap:26px;align-items:center;background:#10373c;padding:clamp(22px,4vw,55px);color:white;border-radius:22px}
+.hero .label{color:var(--lime);margin-bottom:22px}.hero p:last-child{color:#e1f1ed;margin:0}.hero svg{width:100%;height:auto}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.steps section{border-top:2px solid var(--teal);padding-top:16px}
+.note{padding:22px 26px;background:#e6efe7;border-radius:14px;margin-top:24px}.note p:last-child,section p:last-child{margin-bottom:0}
+article{max-width:780px;margin:12px auto;overflow-wrap:anywhere}article h1{font-size:clamp(28px,4.2vw,47px)}li{margin-bottom:.55em}ul,ol{padding-left:1.3em}footer{border-top:1px solid var(--line);font-size:15px;padding:8px 0 24px}
+@media(max-width:820px){.hero,.steps{grid-template-columns:1fr}.hero svg{max-width:380px;margin:auto}.bar{gap:13px}nav{gap:8px 15px;font-size:14px}main{padding:24px 0 36px}body{font-size:16px}.logo{font-size:18px}}
+@media print{body{background:white;color:black;font-size:11pt}nav,.hero svg{display:none}.hero{display:block;background:white;padding:0}.hero,.hero .label,.hero p:last-child{color:black}h2,h3{break-after:avoid}.steps{display:block}}
+</style></head>
+<body><header><div class="wrap bar"><a class="logo" href="./"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#08665d"/><path d="M8 11v14M13 7v22" stroke="#d8f591" stroke-width="2.4"/><path d="M18 10l12 8-12 8Z" fill="white"/></svg>PhysMatPublisher</a><nav aria-label="Разделы сайта"><a href="./">Главная</a><a href="privacy.html" aria-current="page">Конфиденциальность</a><a href="terms.html">Условия</a></nav></div></header>
+<main class="wrap">
+<article><p class="label">PhysMatPublisher · 21 декабря 2026</p>
+<h1>Политика конфиденциальности</h1>
+<p>Эта политика описывает работу локального приложения PhysMatPublisher и его информационных страниц. Приложением управляет владелец канала «ФизМатИнформ». Контакт для вопросов и обращений об удалении данных — <a href="mailto:atary66@gmail.com">atary66@gmail.com</a>.</p>
+<h2>Какие данные обрабатываются</h2>
+<ul><li><strong>Материалы урока.</strong> Приложение читает выбранные видео, дополнительные тексты, изображения и настройки канала. На компьютере формируются расшифровки с временными метками, субтитры, обложки, варианты описания, теги и записи о согласовании.</li>
+<li><strong>Сведения YouTube.</strong> Через YouTube API Services приложение получает идентификатор и название канала, сведения о роликах, включая приватные, их описания, категории, статусы обработки, видимость, расписание, данные субтитров и время выхода. Они нужны для проверки канала, предотвращения дублей, обнаружения правок в Studio и подтверждения публикации.</li>
+<li><strong>Доступ и диагностика.</strong> Приложение хранит данные авторизации, идентификаторы заданий и операций, время запросов, результаты обработки, сведения об ошибках и расходах. Они помогают продолжать прерванные задания и контролировать затраты.</li></ul>
+<h2>Что получает каждый сервис</h2>
+<p><strong>Google и YouTube.</strong> Вход проходит на стороне Google. Приложение получает токены OAuth. При загрузке YouTube получает видео, метаданные, настройки аудитории и видимости, обложку и субтитры. Если владелец назначает выход, передаётся время публикации. Дальнейшая видимость материалов зависит от текущих настроек на YouTube. См. <a href="https://policies.google.com/privacy?hl=ru">Политику конфиденциальности Google</a>.</p>
+<p><strong>OpenAI.</strong> Распознавание речи выполняется на компьютере. При включённой ИИ-обработке приложение передаёт через OpenAI API текст расшифровки, задания редактору, релевантные настройки и примеры из редакционного профиля. При работе с обложкой могут передаваться описание, выбранные изображения и образцы. Не включайте в материалы сведения, которые нельзя передавать этому сервису. См. <a href="https://platform.openai.com/docs/guides/your-data">правила обработки данных OpenAI API</a>.</p>
+<p>Материалы используются для подготовки и выпуска уроков. Владелец приложения не продаёт данные и не использует сведения Google для персонализированной рекламы. Доступ к рабочим материалам имеют люди с правами на соответствующую рабочую папку или резервные копии.</p>
+<h2>Что хранится на устройстве</h2>
+<p>Рабочая папка Windows содержит базу заданий, материалы, историю, снимки статусов и журналы. Токены Google защищаются средствами Windows. Другие файлы могут быть доступны пользователям компьютера, поэтому важно ограничить доступ к папке и копиям. Локальный интерфейс использует служебный cookie сеанса сроком до 30 дней. Перезапуск сервера прекращает действие прежнего сеанса.</p>
+<p>Эти информационные страницы не содержат рекламных блоков, сторонних виджетов и скриптов аналитики. Сайт размещён на GitHub Pages. При посещении GitHub регистрирует IP-адрес для обеспечения безопасности даже без входа в аккаунт. Подробнее — в <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политике конфиденциальности GitHub</a>. Если вы пишете в поддержку, адрес и текст письма используются для ответа.</p>
+<h2>Сроки хранения и удаление</h2>
+<p>Исходники, редакционные материалы и копии остаются на устройстве до удаления владельцем. Отдельно действуют ограничения для данных, полученных через YouTube API. Сведения, для которых установлен 30-дневный срок, необходимо обновлять или удалять не реже одного раза в 30 дней. Владелец отвечает за проверку сохранённых данных, включая резервные копии.</p>
+<p>Чтобы запросить удаление связанных с вами записей, напишите на <a href="mailto:atary66@gmail.com">atary66@gmail.com</a>. Укажите канал или идентификатор видео и предмет обращения. Не отправляйте пароли, коды и токены. По запросу пользователя связанные с ним данные подлежат удалению как можно скорее, в пределах семи календарных дней. Удаление локального задания не снимает видео с YouTube. Контролировать опубликованные материалы можно в <a href="https://studio.youtube.com/">YouTube Studio</a>.</p>
+<h2>Как отключить доступ</h2>
+<ol><li>Проверьте назначенные выходы в Studio. Отзыв доступа сам по себе их не отменяет.</li><li>Воспользуйтесь командой отключения в приложении или удалите доступ PhysMatPublisher в <a href="https://security.google.com/settings/security/permissions">настройках безопасности Google</a>.</li><li>Для удаления сохранённых данных отдельно обратитесь к владельцу приложения. После отключения через приложение авторизованные данные YouTube подлежат удалению в пределах семи дней, при отзыве через Google — в пределах 30 дней. Срок для прямого запроса пользователя указан выше.</li></ol>
+<p>Подробнее о правилах доступа — <a href="https://developers.google.com/terms/api-services-user-data-policy">политика Google в отношении пользовательских данных API</a> и <a href="https://developers.google.com/youtube/terms/developer-policies">правила YouTube API Services</a>.</p>
+<div class="note"><p>По вопросам, жалобам и запросам об удалении данных пишите на <a href="mailto:atary66@gmail.com">atary66@gmail.com</a>.</p><p><a href="terms.html">Условия использования PhysMatPublisher</a></p></div></article></main>
+<footer><div class="wrap bar"><div>Поддержка · <a href="mailto:atary66@gmail.com">atary66@gmail.com</a></div><nav aria-label="Дополнительная навигация"><a href="./">Главная</a><a href="privacy.html" aria-current="page">Конфиденциальность</a><a href="terms.html">Условия</a></nav></div></footer>
+</body></html>
